@@ -1,6 +1,6 @@
 ### Eirik Breen
 
-Senior systems consultant. Linux, Kubernetes, GitOps, and PCI-DSS (RHEL, K3s, Argo CD, Ansible, Vault). I want the next person to see what changed and why.
+Senior systems consultant. Linux, Kubernetes, GitOps, and PCI-DSS (RHEL, K3s, Argo CD, Ansible, Vault).
 
 After hours: homelab, native apps, local models, coding agents. Mostly things that seemed like a good idea at midnight.
 
